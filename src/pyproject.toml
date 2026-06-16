@@ -17,7 +17,7 @@ aiohttp = "^3.13.3"
 
 async-rest-client = { path = "../vendors/deps-async-rest-client", develop = true }
 deps-observability-instrumentation = { path = "../vendors/deps-observability-instrumentation", develop = true }
-python-multipart = "^0.0.22"
+python-multipart = ">=0.0.22,<0.0.32"
 more-itertools = "^9.1.0"
 fastapi-csrf-protect = ">=1.0.6"
 httpx = "^0.27"
